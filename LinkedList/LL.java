@@ -21,7 +21,7 @@ class LL{
                 head = newNode;
                 return;
             }
-            
+             
             newNode.next = head;
             head = newNode;
         } 
@@ -84,7 +84,7 @@ class LL{
         LL list = new LL();
         list.addFirst("a");
         list.addFirst("is");
-        list.addFirst("this");
+        list.addFirst("this"); //list.add() - this consider addLast
         list.addLast("list");
         list.print();
 
